@@ -1,1 +1,43 @@
-Welcome to the superna9999 wiki!
+## Talks Timeline
+
+### 2016
+
+* [ELC Europe: No, it's never too late to upstream your legacy linux based platform](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2016)
+
+### 2017
+
+* [ELC North America: Mainline Linux on Amlogic SoCs](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2017)
+* [Embedded Recipes: Mainline Linux on Amlogic SoCs](https://github.com/superna9999/superna9999/wiki/ER-Talks#2017)
+
+### 2018
+
+* [LinuxConf Australia: Device Tree: Past, Present, and Future](https://github.com/superna9999/superna9999/wiki/LCA-Talks#2018)
+* [LinuxConf Australia: Status of Mainline Linux on AmLogic SoCs](https://github.com/superna9999/superna9999/wiki/LCA-Talks#2018)
+
+### 2019
+
+* [ELC Europe: Device tree, past, present, future](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2019)
+
+### 2020
+
+* [ELC North America: War story - Using mainline linux for an Android TV bsp](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2020)
+* [ELC Europe: What the clock !](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2020-1)
+* [ELC Europe: u-boot- porting and maintaining a bootloader for a multimedia soc family](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2020-1)
+* [Open Source Tech Conference: War Story: Using Mainline Linux for an Android TV BSP](https://github.com/superna9999/superna9999/wiki/Talks)
+* [Live Embedded Event: What The Clock! - Linux Clock Subsystem Internals](https://github.com/superna9999/superna9999/wiki/Talks)
+
+### 2021
+
+* [ELC North America: Introduction to pin muxing and gpio control under linux](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2021)
+
+### 2022
+
+None
+
+### 2023
+
+* [Embedded Recipes: Display support on Embedded Systems: a tour of Linux implementation & limitations](https://github.com/superna9999/superna9999/wiki/ER-Talks#2023)
+
+### 2024
+
+* [FOSDEM: Mainline Linux on Qualcomm SoCs, are we here now ?](https://github.com/superna9999/superna9999/wiki/Talks)
