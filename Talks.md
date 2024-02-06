@@ -9,3 +9,8 @@
     * December 2020: What The Clock! - Linux Clock Subsystem Internals
       * Video: https://www.youtube.com/watch?v=bcxrSBIwZVU
       * Slides: https://fr.slideshare.net/superna/lee-2020-what-the-clock
+  * [FOSDEM](https://fosdem.org/)
+    * February 2024: [Mainline Linux on Qualcomm SoCs, are we here now ?](https://fosdem.org/2024/schedule/event/fosdem-2024-1707-mainline-linux-on-qualcomm-socs-are-we-here-now-/)
+      * Video: https://video.fosdem.org/2024/h1309/fosdem-2024-1707-mainline-linux-on-qualcomm-socs-are-we-here-now-.av1.webm
+      * Slides: https://fosdem.org/2024/events/attachments/fosdem-2024-1707-mainline-linux-on-qualcomm-socs-are-we-here-now-/slides/21233/FOSDEM24_-_Mainline_Linux_on_Qualcomm_SoCs_are_cW72KOo.pdf
+    
