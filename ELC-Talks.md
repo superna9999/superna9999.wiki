@@ -5,19 +5,26 @@
 ### 2017
 
 * Mainline Linux on Amlogic SoCs
-  * Slides: https://fr.slideshare.net/superna/elc-north-america-2017-mainline-linux-on-amlogic-socs
+  * Slides: https://elinux.org/images/9/9e/Elcna-2017-amlogic.pdf / https://fr.slideshare.net/superna/elc-north-america-2017-mainline-linux-on-amlogic-socs
   * Video: https://www.youtube.com/watch?v=dG4lgngwKiA
 
 ### 2020
 
 * War story - Using mainline linux for an Android TV bsp
-  * Slides: https://fr.slideshare.net/superna/war-story-using-mainline-linux-for-an-android-tv-bsp
+  * Slides: https://elinux.org/images/5/50/War_Story_Using_Mainline_Linux_for_an_Android_TV_BSP.pdf / https://fr.slideshare.net/superna/war-story-using-mainline-linux-for-an-android-tv-bsp
   * Video: https://www.youtube.com/watch?v=QDbY-tLOJTo
 
 ### 2021
 
 * Introduction to pin muxing and gpio control under linux
-  * Slides: https://fr.slideshare.net/superna/elc-north-america-2021-introduction-to-pin-muxing-and-gpio-control-under-linux
+  * Slides: https://elinux.org/images/a/a7/ELC-2021_Introduction_to_pin_muxing_and_GPIO_control_under_Linux.pdf / https://fr.slideshare.net/superna/elc-north-america-2021-introduction-to-pin-muxing-and-gpio-control-under-linux
+  * Video: https://youtu.be/v8j1atWLRXo
+
+### 2024
+
+* No, It's (Still) Never Too Late to Upstream Your Legacy Linux Based Platforms	
+  * Slides: https://elinux.org/images/6/68/No_Its_Never_Too_Late_to_Upstream_Your_Legacy_Linux_Based_Platforms-EOSS24.pdf
+  * Video: https://youtu.be/MixliRseXqo?si=fV2fPj4-Z0gcVkg1
 
 ## Embedded Linux Conference Europe
 
@@ -35,9 +42,9 @@
 ### 2020
 
 * What the clock !
-  * Slides: https://fr.slideshare.net/superna/elc-europe-2020-what-the-clock
+  * Slides: https://elinux.org/images/a/ac/ELC-E_2020_What_The_Clock_%21.pdf / https://fr.slideshare.net/superna/elc-europe-2020-what-the-clock
   * Video: https://www.youtube.com/watch?v=Io2r3STrMSo
 
 * u-boot- porting and maintaining a bootloader for a multimedia soc family
-  * Slides: https://fr.slideshare.net/superna/elc-europe-2020-uboot-porting-and-maintaining-a-bootloader-for-a-multimedia-soc-family
+  * Slides: https://elinux.org/images/e/ef/ELC-E_2020_U-Boot_porting_and_maintaining_a_bootloader_for_a_multimedia_SoC_family.pdf / https://fr.slideshare.net/superna/elc-europe-2020-uboot-porting-and-maintaining-a-bootloader-for-a-multimedia-soc-family
   * Video: https://www.youtube.com/watch?v=u0-swEMDFp0
