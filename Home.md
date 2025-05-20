@@ -44,3 +44,9 @@ None
 * [ELC North America: No, It's (Still) Never Too Late to Upstream Your Legacy Linux Based Platforms](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2024)
 * [Linaro Connect: Qualcomm and Upstream Kernel BoF](https://github.com/superna9999/superna9999/wiki/Talks)
 * [Azur Tech Summer: Développeur du Noyau Linux, un métier à part](https://github.com/superna9999/superna9999/wiki/Talks)
+
+### 2025
+
+* [Linaro Connect: LIS25-125 U-Boot: a quick and painless bootloader for Qualcomm SoCs
+](https://github.com/superna9999/superna9999/wiki/Talks)
+* [Linaro Connect: LIS25-241 Qualcomm and Upstream Kernel BoF 2025](https://github.com/superna9999/superna9999/wiki/Talks)
