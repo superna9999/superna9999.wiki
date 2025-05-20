@@ -17,6 +17,10 @@
     * May 2024: [Qualcomm and Upstream Kernel BoF](https://resources.linaro.org/fr/resource/jFEc6ncgikQ4rqaRHGb1hU)
       * Video: https://www.youtube.com/watch?v=R6YUJ3Wdp_Y / https://resources.linaro.org/fr/resource/jFEc6ncgikQ4rqaRHGb1hU
       * Slides: https://fileserver.linaro.org/s/6ZHF3iKmrRdN3Fb / https://resources.linaro.org/fr/resource/jFEc6ncgikQ4rqaRHGb1hU
+    * May 2025: [LIS25-241 Qualcomm and Upstream Kernel BoF 2025](https://www.kitefor.events/events/linaro-connect-2025/submissions/257)
+      * Video: https://resources.linaro.org/en/resource/8hcancPkpGugKyV9sH9BXV
+    * May 2025: [LIS25-125 U-Boot: a quick and painless bootloader for Qualcomm SoCs](https://www.kitefor.events/events/linaro-connect-2025/submissions/259)
+      * Video: https://resources.linaro.org/en/resource/sVBJVAY8KgoJCSUimvhnkN
   * [Azur Tech Summer](https://www.telecom-valley.fr/azurtechsummer/)
     * July 2024: [Développeur du Noyau Linux, un métier à part](https://www.telecom-valley.fr/conferences-azurtechsummer-2024/)
       * Slides: https://fileserver.linaro.org/s/cwbzxHXEyfx6RJc
