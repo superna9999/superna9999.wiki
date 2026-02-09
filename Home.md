@@ -50,3 +50,7 @@ None
 * [Linaro Connect: LIS25-125 U-Boot: a quick and painless bootloader for Qualcomm SoCs
 ](https://github.com/superna9999/superna9999/wiki/Talks)
 * [Linaro Connect: LIS25-241 Qualcomm and Upstream Kernel BoF 2025](https://github.com/superna9999/superna9999/wiki/Talks)
+
+### 2026
+
+* [FOSDEM: Snapdragon 8 Gen 3 Mainline: From Day-1 Patches to Product Reality](https://github.com/superna9999/superna9999/wiki/Talks)
