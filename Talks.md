@@ -13,6 +13,9 @@
     * February 2024: [Mainline Linux on Qualcomm SoCs, are we here now ?](https://fosdem.org/2024/schedule/event/fosdem-2024-1707-mainline-linux-on-qualcomm-socs-are-we-here-now-/)
       * Video: https://video.fosdem.org/2024/h1309/fosdem-2024-1707-mainline-linux-on-qualcomm-socs-are-we-here-now-.av1.webm
       * Slides: https://fosdem.org/2024/events/attachments/fosdem-2024-1707-mainline-linux-on-qualcomm-socs-are-we-here-now-/slides/21233/FOSDEM24_-_Mainline_Linux_on_Qualcomm_SoCs_are_cW72KOo.pdf
+    * February 2026: [Snapdragon 8 Gen 3 Mainline: From Day-1 Patches to Product Reality](https://fosdem.org/2026/schedule/event/SXNNMZ-snapdragon_8_gen_3_mainline_from_day-1_patches_to_product_reality/)
+      * Video: https://video.fosdem.org/2026/ub4132/SXNNMZ-snapdragon_8_gen_3_mainline_from_day-1_patches_to_product_reality.av1.webm
+      * Slides: https://fosdem.org/2026/events/attachments/SXNNMZ-snapdragon_8_gen_3_mainline_from_day-1_patches_to_product_reality/slides/267187/fosdem_20_bqxykvk.pdf
   * [Linaro Connect](https://www.linaro.org/events/)
     * May 2024: [Qualcomm and Upstream Kernel BoF](https://resources.linaro.org/fr/resource/jFEc6ncgikQ4rqaRHGb1hU)
       * Video: https://www.youtube.com/watch?v=R6YUJ3Wdp_Y / https://resources.linaro.org/fr/resource/jFEc6ncgikQ4rqaRHGb1hU
