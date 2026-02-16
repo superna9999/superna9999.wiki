@@ -1,6 +1,6 @@
 ## Blog Posts
 
-* [Mailing lists excessive bounce issues ?  lei is the solution](https://github.com/superna9999/superna9999/wiki/blog-2026-02-16-mailing-lists-lei)
+* [Mailing lists excessive bounce issues ?  lei is the solution](https://github.com/superna9999/superna9999/wiki/Mailing-lists-excessive-bounce-issues-%3F--lei-is-the-solution)
 
 ## Talks Timeline
 
