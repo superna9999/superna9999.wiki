@@ -64,7 +64,7 @@ So now you have your search strings:
 
 * `l:linux-arm-msm.vger.kernel.org  AND rt:1.week.ago..`  
 * `l:linux-phy.lists.infradead.org AND rt:1.week.ago..`  
-* `l:u-boot.lists.denx.de AND rt:1.week.ago..`
+* `l:u-boot.lists.u-boot-project.org AND rt:1.week.ago..`
 
 Now you need to identify where you want the emails to be stored on the imap server, for example you can have a “Lists” directory with each mailing list subdirectory, which gives the following URIs:
 
@@ -88,12 +88,12 @@ Then for each mailing-list append the URI and the search string, like:
 
 * `-o imaps://imap.gmail.com/Lists/linux-arm-msm 'l:linux-arm-msm.vger.kernel.org AND rt:1.week.ago..'`  
 * `-o imaps://imap.gmail.com/Lists/linux-phy 'l:linux-phy.lists.infradead.org AND rt:1.week.ago..'`  
-* `-o imaps://imap.gmail.com/Lists/u-boot 'l:u-boot.lists.denx.de AND rt:1.week.ago..'`
+* `-o imaps://imap.gmail.com/Lists/u-boot 'l:u-boot.lists.u-boot-project.org AND rt:1.week.ago..'`
 
 Which gives the following commands to run:  
 `lei q --include https://lore.kernel.org/all/ --threads --dedupe=mid --jobs=,2 --augment -o imaps://imap.gmail.com/Lists/linux-arm-msm 'l:linux-arm-msm.vger.kernel.org AND rt:1.week.ago..'`  
 `lei q --include https://lore.kernel.org/all/ --threads --dedupe=mid --jobs=,2 --augment -o imaps://imap.gmail.com/Lists/linux-phy 'l:linux-phy.lists.infradead.org AND rt:1.week.ago..'`  
-`lei q --include https://lore.kernel.org/all/ --threads --dedupe=mid --jobs=,2 --augment-o imaps://imap.gmail.com/Lists/u-boot 'l:u-boot.lists.denx.de AND rt:1.week.ago..'`
+`lei q --include https://lore.kernel.org/all/ --threads --dedupe=mid --jobs=,2 --augment -o imaps://imap.gmail.com/Lists/u-boot 'l:u-boot.lists.u-boot-project.org AND rt:1.week.ago..'`
 
 When running each command, `lei` will ask you for a login and password for the IMAP authentication, for Google Mail you should create an application password. Please follow the help at [https://support.google.com/mail/answer/185833](https://support.google.com/mail/answer/185833) 
 
