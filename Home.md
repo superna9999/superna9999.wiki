@@ -58,3 +58,10 @@ None
 ### 2026
 
 * [FOSDEM: Snapdragon 8 Gen 3 Mainline: From Day-1 Patches to Product Reality](https://github.com/superna9999/superna9999/wiki/Talks)
+* [XDC: Bringing Linux DRM Display Panel support in the modern age](https://github.com/superna9999/superna9999/wiki/Talks)
+* [XDC: Handling XR Displays in the Linux Graphics Stack](https://github.com/superna9999/superna9999/wiki/Talks)
+* [Linux Plumbers: Bringing Linux DRM Display Panel support in the modern age](https://github.com/superna9999/superna9999/wiki/Talks)
+* [Linux Plumbers: DT bindings and sources shared with U-Boot: current status and ongoing work](https://github.com/superna9999/superna9999/wiki/Talks)
+* [ELC Europe: Bring Linux DRM Display Panel Support in the Modern Age](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2026)
+* [ELC Europe: How We Shipped Power & Perf Optimized Snapdragon Based Product on Upstream](https://github.com/superna9999/superna9999/wiki/ELC-Talks#2026)
+* [OSS Europe: Anatomy of a Mainline Linux Driver](https://github.com/superna9999/superna9999/wiki/Talks)
